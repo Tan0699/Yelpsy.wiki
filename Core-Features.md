@@ -3,8 +3,10 @@ Can see posts of products that everyone displays.
 
 Can post and edit/delete posts that belongs to the user.
 
+
 ##Shops
 Each user can create multiple shops to categorize their products that they are selling 
+
 
 ## Reviews
 Leave feed back for any product that does not belong to the user (in the future, can only leave feedback on the posts that the user had purchased)
