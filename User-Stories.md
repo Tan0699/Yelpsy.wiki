@@ -43,5 +43,8 @@
     * Being able to delete the product is important because I don't want to be selling the same food forever.
       * The food that I post will be displayed publicly without the requirement of being an authorized user, and I can see what other people are selling 
         *as well
-
-
+## Reviews
+* As a logged in user, I want to see the reviews of other people's food so I know if it is good or not.
+  * I also want to be able to post reviews of other peoples food and be able to have reviews on my food as well because feedback is one of the most 
+    *important factors for a business.
+      * Finally, being able to edit and delete reviews would be crucial because people always change their mind.
