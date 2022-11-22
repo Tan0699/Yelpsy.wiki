@@ -37,7 +37,7 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Foods 
+## Posts
 * As a logged in user, I want to be able to post what food I am selling.
   * I also want to be able to edit the information of the food I am selling incase I either run out or change its recipe.
     * Being able to delete the product is important because I don't want to be selling the same food forever.
