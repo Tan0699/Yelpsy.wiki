@@ -43,7 +43,16 @@
     * Being able to delete the product is important because I don't want to be selling the same food forever.
       * The food that I post will be displayed publicly without the requirement of being an authorized user, and I can see what other people are selling 
         *as well
-## Reviews
+
+
+## Shops 
+* As a user, I want to be able to search for the type of food that I want to eat or choose product from a certain shop because I like that shop's 
+  previous items
+  * I also want to have my own shops and separate those shops based on the type of products that I am selling. Being able to delete and edit them will be 
+    just as important incase I change my mind.
+
+
+## Reviews(BONUS will implement if have time)
 * As a logged in user, I want to see the reviews of other people's food so I know if it is good or not.
   * I also want to be able to post reviews of other peoples food and be able to have reviews on my food as well because feedback is one of the most 
     *important factors for a business.
