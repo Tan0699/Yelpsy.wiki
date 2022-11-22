@@ -6,3 +6,7 @@
 ![Wirefram2](https://user-images.githubusercontent.com/106413691/203381976-4aafb1da-b0c6-45ad-b536-1a6e7410c462.png)
 ### Etsy Example
 ![Wirefram4](https://user-images.githubusercontent.com/106413691/203401539-7bddbd29-64d9-45f3-b151-6891b2ce5bca.png)
+## Signup/Login Page
+![Wirefram6](https://user-images.githubusercontent.com/106413691/203420791-9aa2f387-4f29-4004-b6ac-af2d71e116f1.png)
+## Etsy Example
+![Wirefram5](https://user-images.githubusercontent.com/106413691/203420774-d8bdb9ba-46e2-4742-935f-a7915e963b54.png)
