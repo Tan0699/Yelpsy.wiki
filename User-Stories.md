@@ -42,7 +42,8 @@
   previous items
   * I also want to have my own shops and separate those shops based on the type of products that I am selling. Being able to delete and edit them will be 
     just as important incase I change my mind and its information can not be changed by other users.
-    * All of the shops will be displayed on the splash page so that all users including the unauthorized can see all of the types of food that are sold.
+    * All of the shops will be displayed on the splash page so that all users including the unauthorized can access all of the types of food that are 
+       sold.
 
 ## Posts
 * As a logged in user, I want to be able to post what food I am selling as long as I already have a shop.
